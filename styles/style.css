@@ -325,23 +325,23 @@
     height: 100%;
   }
   
-  .gallery__img-sunset { 
-    grid-area: sunset; 
+  .gallery__img-sunset {
+    grid-area: sunset;
   }
   
-  .gallery__img-ice-cream { 
-    grid-area: ice-cream; 
+  .gallery__img-ice-cream {
+    grid-area: ice-cream;
   }
   
-  .gallery__img-tape { 
-    grid-area: tape; 
+  .gallery__img-tape {
+    grid-area: tape;
   }
   
-  .gallery__img-books { 
+  .gallery__img-books {
     grid-area: books;
   }
   
-  .gallery__img-street { 
+  .gallery__img-street {
     grid-area: street;
   }
 }
