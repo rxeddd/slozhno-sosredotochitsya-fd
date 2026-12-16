@@ -224,7 +224,7 @@
     grid-template-columns: 1fr 2fr;
   }
 
-  .section__reason{
+  .section__reason {
     grid-template-rows: auto 2fr;
   }
 
@@ -320,34 +320,34 @@
   .gallery__img {
     height: 100%;
   }
-
-  .gallery__img-sunset { 
-    grid-area: gallery__img-sunset; 
-  }
-
-  .gallery__img-ice-cream { 
-    grid-area: gallery__img-ice-cream; 
-  }
-
-  .gallery__img-tape { 
-    grid-area: gallery__img-tape; 
-  }
-
-  .gallery__img-books { 
-    grid-area: gallery__img-books;
-  }
-
-  .gallery__img-street { 
-    grid-area: gallery__img-street;
-  }
 }
 
 /* Подвал */
 
+.gallery__img-sunset { 
+  grid-area: gallery__img-sunset; 
+}
+
+.gallery__img-ice-cream { 
+  grid-area: gallery__img-ice-cream; 
+}
+
+.gallery__img-tape { 
+  grid-area: gallery__img-tape; 
+}
+
+.gallery__img-books { 
+  grid-area: gallery__img-books;
+}
+
+.gallery__img-street { 
+  grid-area: gallery__img-street;
+}
+
 .footer {
   display: grid;
   place-items: center;
-  min-height: 100vh;;
+  min-height: 100vh;
   padding: 0 10px;
 }
 
