@@ -238,6 +238,10 @@
 }
 
 @media (width >= 1024px) {
+  .section {
+    grid-template-columns: calc((100% - 40px) / 3) 1fr;
+  }
+  
   .section__reason .section__cards {
     grid-template-columns: repeat(3, 1fr);
   }
@@ -311,38 +315,38 @@
     grid-template-columns: repeat(3, 1fr);
     grid-template-rows: minmax(0, 192fr) minmax(0, 230fr) minmax(0, 318fr);
     grid-template-areas: 
-    "gallery__img-sunset gallery__img-sunset gallery__img-ice-cream"
-    "gallery__img-tape gallery__img-books gallery__img-ice-cream"
-    "gallery__img-tape gallery__img-street gallery__img-street";
+    "sunset sunset ice-cream"
+    "tape books ice-cream"
+    "tape street street";
     gap: 20px;
   }
-
+  
   .gallery__img {
     height: 100%;
+  }
+  
+  .gallery__img-sunset { 
+    grid-area: sunset; 
+  }
+  
+  .gallery__img-ice-cream { 
+    grid-area: ice-cream; 
+  }
+  
+  .gallery__img-tape { 
+    grid-area: tape; 
+  }
+  
+  .gallery__img-books { 
+    grid-area: books;
+  }
+  
+  .gallery__img-street { 
+    grid-area: street;
   }
 }
 
 /* Подвал */
-
-.gallery__img-sunset { 
-  grid-area: gallery__img-sunset; 
-}
-
-.gallery__img-ice-cream { 
-  grid-area: gallery__img-ice-cream; 
-}
-
-.gallery__img-tape { 
-  grid-area: gallery__img-tape; 
-}
-
-.gallery__img-books { 
-  grid-area: gallery__img-books;
-}
-
-.gallery__img-street { 
-  grid-area: gallery__img-street;
-}
 
 .footer {
   display: grid;
